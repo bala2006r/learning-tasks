@@ -1,0 +1,6 @@
+lst1=input("Enter the first list numbers")
+lst2=input("Enter the second list numbers")
+set1=set(lst1.split())
+set2=set(lst2.split())
+print(set1&set2)
+print(set1^set2)
