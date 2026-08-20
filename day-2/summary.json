@@ -1,0 +1,26 @@
+{
+    "total_students": 5,
+    "average_marks": 84.0,
+    "students": [
+        {
+            "name": "Bala",
+            "marks": 85.0
+        },
+        {
+            "name": "Arul",
+            "marks": 72.0
+        },
+        {
+            "name": "kamlesh",
+            "marks": 90.0
+        },
+        {
+            "name": "Pranesh",
+            "marks": 78.0
+        },
+        {
+            "name": "Dhanush",
+            "marks": 95.0
+        }
+    ]
+}
